@@ -9,6 +9,7 @@ import HeroSection from "@/components/HeroSection";
 import SportsGrid from "@/components/SportsGrid";
 import Dashboard from "@/components/Dashboard";
 import RoleSelector from "@/components/RoleSelector";
+import DrillsGrid from "@/components/DrillsGrid";
 import NotFound from "@/pages/not-found";
 
 function HomePage() {
@@ -68,6 +69,7 @@ function HomePage() {
                 </p>
               </div>
               <SportsGrid />
+              <DrillsGrid />
             </div>
           </div>
         )}

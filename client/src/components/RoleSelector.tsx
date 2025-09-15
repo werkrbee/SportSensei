@@ -37,7 +37,7 @@ export default function RoleSelector({ selectedRole, onRoleSelect }: RoleSelecto
       <div className="text-center">
         <h2 className="text-2xl font-bold mb-2">Choose Your Role</h2>
         <p className="text-muted-foreground">
-          Select how you'll be using SportsFlex to get the most relevant experience
+          Select how you'll be using SportsCopilot to get the most relevant experience
         </p>
       </div>
 

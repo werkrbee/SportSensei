@@ -19,7 +19,7 @@ export default function Header() {
           <Button variant="ghost" size="icon" className="md:hidden" data-testid="button-menu">
             <Menu className="h-5 w-5" />
           </Button>
-          <h1 className="text-xl font-bold text-primary">SportsFlex</h1>
+          <h1 className="text-xl font-bold text-primary">SportsCopilot</h1>
         </div>
 
         {/* Search Bar */}
