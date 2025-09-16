@@ -10,6 +10,7 @@ import SportsGrid from "@/components/SportsGrid";
 import Dashboard from "@/components/Dashboard";
 import RoleSelector from "@/components/RoleSelector";
 import DrillsGrid from "@/components/DrillsGrid";
+import AgentsGrid from "@/components/AgentsGrid";
 import NotFound from "@/pages/not-found";
 
 function HomePage() {
@@ -48,6 +49,7 @@ function HomePage() {
         {!selectedRole ? (
           <>
             <HeroSection />
+            <AgentsGrid />
             <div className="px-4 py-16">
               <div className="max-w-4xl mx-auto">
                 <RoleSelector

@@ -24,13 +24,13 @@ export default function HeroSection() {
           </Badge>
           
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Master Your
-            <span className="text-primary block">Athletic Potential</span>
+            Your Personal
+            <span className="text-primary block">AI Training Team</span>
           </h1>
           
           <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-            Get personalized sports assessments and practice plans tailored to your skill level. 
-            Train smarter with AI-driven insights for basketball, soccer, tennis, and more.
+            Three specialized AI agents work together to assess your skills, design practice plans, 
+            and guide your training. Experience the future of personalized athletic development.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
